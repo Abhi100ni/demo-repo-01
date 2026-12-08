@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3d transform</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            perspective: 700px;  /* perspective add krna jaruri h 3d ke liye */
+        }
+        div{
+            height: 100px;
+            width: 100px;
+            border: 1px solid;
+            text-align: center;
+            vertical-align: middle;
+            background-color: red;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+
+
+            transform: rotateZ(45deg);
+            transform: rotateY(45deg);
+            transform: rotateX(45deg);
+
+
+            transform: rotate3d(1 , 1 , 0 , 45deg); /* x , y , z , degree  */
+
+            
+            transform: translateZ(50px);  /* issme dikkat h check krni h  */
+
+            
+            transform: translate3d(150px 510px 150px);  /* issme dikkat h check krni h  */
+
+
+            transform: scaleZ(5); /* skip this for now , ye sidha dikhta nhi h */
+            
+            transform: scaleY(5); 
+        }
+    </style>
+</head>
+<body>
+    <div>hello</div>
+</body>
+</html>
